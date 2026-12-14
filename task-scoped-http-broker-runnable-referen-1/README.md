@@ -377,13 +377,13 @@ Run `python -B -m unittest -v test_broker` after extracting the files. These tes
 2. Stop the mock, issue a new one-call task, and call the broker: expect 502; start the mock and retry the same token: expect 403. A reservation is spent even if the process crashes before dispatch. This favors a hard upper bound over availability.
 3. From the agent, verify no route to the mock, internet, host services, cloud metadata or private production networks, and no way to read the secret/database. Check the actual host firewall, IPv4/IPv6 and Docker DNS behavior; Compose `internal` alone is not proof of complete host isolation. For an offline test use an isolated external-network canary controlled by the operator, not a public destination.
 4. Confirm redirect responses do not trigger a second request, arbitrary URL fields fail, and responses/errors/logs never contain the fake upstream credential. Review each future connector: a permitted API can itself expose secrets or trigger server-side requests.
-5. Production hardening still required: authenticated encrypted transport, ingress concurrency/rate limits, total request deadlines, trusted issuance authentication and audit events without tokens, revocation, schema review, resource exhaustion tests, encrypted backup policy, and a deployment-specific network test. The standard-library threaded HTTP server is for a controlled pilot, not hostile public traffic.
+5. Production hardening still required: authenticated encrypted transport, ingress concurrency/rate limits, total request deadlines, trusted issuance authentication and audit events without tokens, revocation, schema review, resource exhaustion tests, encrypted backup policy, and a deployment-specific network test. The standard-library threaded HTTP server is for controlled evaluation, not hostile public traffic.
 
-To revoke a task immediately, a trusted operator may set its `remaining` to zero with a parameterized SQLite update; already dispatched calls cannot be recalled. Stop the agent and broker to end the pilot (`docker compose stop`). Do not use volume deletion as a routine restart mechanism. Native provider tokens, financial budgets, multiple broker hosts, arbitrary browser traffic and production certification are outside this reference scope.
+To revoke a task immediately, a trusted operator may set its `remaining` to zero with a parameterized SQLite update; already dispatched calls cannot be recalled. Stop the agent and broker to end the evaluation (`docker compose stop`). Do not use volume deletion as a routine restart mechanism. Native provider tokens, financial budgets, multiple broker hosts, arbitrary browser traffic and production certification are outside this reference scope.
 
 
 ---
 
-**Need it customised, or a full version for your work?** [Message us on Telegram](https://t.me/mostafa_ideas_2050_bot?start=r_page_1), no sign-up.
+**Free files library:** [مكتبة ملفات مكتبك الذكي](https://matya1406-coder.github.io/free-tools/smart-office/?utm_source=task-scoped-http-broker-runnable-referen-1&utm_medium=readme) · [Join the Telegram channel](https://t.me/maktabak_alzaki) for every new free file.
 
-**محتاج نسخة مخصصة أو كاملة لشغلك؟** [ابعتلنا على تليجرام](https://t.me/mostafa_ideas_2050_bot?start=r_page_1) من غير تسجيل.
+**ملفات مجانية جاهزة:** [مكتبة مكتبك الذكي](https://matya1406-coder.github.io/free-tools/smart-office/?utm_source=task-scoped-http-broker-runnable-referen-1&utm_medium=readme) · [قناة التيليجرام](https://t.me/maktabak_alzaki) — كل ملف جديد بينزل هناك الأول.

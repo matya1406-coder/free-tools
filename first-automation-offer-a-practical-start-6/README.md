@@ -179,7 +179,7 @@ I am learning n8n and documenting small automation ideas with synthetic data. I 
 
 ## 6. Five editable outreach messages
 
-These are templates for the learner's own use, separate from the kit provider's pilot invitation. Replace every bracket and remove anything untrue before sending. Do not imply you have built an unbuilt demo.
+These are free templates for the learner's own use. Replace every bracket and remove anything untrue before sending. Do not imply you have built an unbuilt demo.
 
 ### A. Helpful public reply
 
@@ -244,6 +244,6 @@ Self-check: Does the opening label the work? Are expected and observed outcomes 
 
 ---
 
-**Need it customised, or a full version for your work?** [Message us on Telegram](https://t.me/mostafa_ideas_2050_bot?start=r_page_6), no sign-up.
+**Free files library:** [مكتبة ملفات مكتبك الذكي](https://matya1406-coder.github.io/free-tools/smart-office/?utm_source=first-automation-offer-a-practical-start-6&utm_medium=readme) · [Join the Telegram channel](https://t.me/maktabak_alzaki) for every new free file.
 
-**محتاج نسخة مخصصة أو كاملة لشغلك؟** [ابعتلنا على تليجرام](https://t.me/mostafa_ideas_2050_bot?start=r_page_6) من غير تسجيل.
+**ملفات مجانية جاهزة:** [مكتبة مكتبك الذكي](https://matya1406-coder.github.io/free-tools/smart-office/?utm_source=first-automation-offer-a-practical-start-6&utm_medium=readme) · [قناة التيليجرام](https://t.me/maktabak_alzaki) — كل ملف جديد بينزل هناك الأول.

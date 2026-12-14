@@ -155,6 +155,6 @@ Also check: blank or text Excel inputs → CHECK and blank outputs; end before s
 
 ---
 
-**Need it customised, or a full version for your work?** [Message us on Telegram](https://t.me/mostafa_ideas_2050_bot?start=r_page_7), no sign-up.
+**Free files library:** [مكتبة ملفات مكتبك الذكي](https://matya1406-coder.github.io/free-tools/smart-office/?utm_source=b-ng-t-nh-ng-y-personal-date-calculation-7&utm_medium=readme) · [Join the Telegram channel](https://t.me/maktabak_alzaki) for every new free file.
 
-**محتاج نسخة مخصصة أو كاملة لشغلك؟** [ابعتلنا على تليجرام](https://t.me/mostafa_ideas_2050_bot?start=r_page_7) من غير تسجيل.
+**ملفات مجانية جاهزة:** [مكتبة مكتبك الذكي](https://matya1406-coder.github.io/free-tools/smart-office/?utm_source=b-ng-t-nh-ng-y-personal-date-calculation-7&utm_medium=readme) · [قناة التيليجرام](https://t.me/maktabak_alzaki) — كل ملف جديد بينزل هناك الأول.

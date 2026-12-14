@@ -41,3 +41,7 @@ Downloadable files live in `smart-office/`.
 Need a specific file? Ask in the [Telegram channel](https://t.me/maktabak_alzaki) or open an
 [issue](https://github.com/matya1406-coder/free-tools/issues) — requests are
 made for free and added to the library for everyone.
+
+## Visit counting / قياس الزيارات
+
+Free, privacy-friendly counting is prepared but not active yet — see [ANALYTICS_AR.md](ANALYTICS_AR.md). No tracking runs until the owner adds a Cloudflare Web Analytics token.
