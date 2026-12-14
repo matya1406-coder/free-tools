@@ -6,7 +6,7 @@ This is a usable text edition: scripts, recording tables, coding rules, and synt
 
 Only the supplied excerpts were available; the linked issues and their surrounding documents were not accessed. Product behavior, geography, participant access, and commercial terms are unknown.
 
-- Marketplace track: assume a marketplace involving merchants, buyers, couriers/carriers, and providers of managed hosting. Four separate scripts are supplied here to address the four roles explicitly requested. This reference set is an exception to the standard pilot package of three scripts/up to three segments. A standard order must select three roles; do not silently combine the fourth.
+- Marketplace track: assume a marketplace involving merchants, buyers, couriers/carriers, and providers of managed hosting. Four separate scripts are supplied here to address the four roles explicitly requested. This free reference set includes four scripts as an exception to the usual three scripts/up to three segments. Pick the three roles you need; do not silently combine the fourth.
 - Reading track: assume a tool for handling newsletter or reading overload, with self-hosting developers and newsletter-overloaded professionals/knowledge workers as candidate segments. “PRODUCT_STRATEGY §2 and Appendix B” were not supplied. The scripts below are a standalone substitute, not a reproduction or assertion of compliance. Before research that requires those sections, obtain them and reconcile wording and coverage.
 - Each script lasts 20 minutes. Use the reading track for the requested ten interviews: five self-hosting developers and five newsletter-overloaded professionals. The marketplace track is a separate study; do not pool its results with the reading track.
 - The client recruits participants and conducts interviews. These are research prompts, not legal consent or privacy documents. Use the organization’s applicable process before collecting personal data.
@@ -216,6 +216,6 @@ Example synthesis: one fictional developer describes retrieval friction (1/1 fic
 
 ---
 
-**Need it customised, or a full version for your work?** [Message us on Telegram](https://t.me/mostafa_ideas_2050_bot?start=r_page_8), no sign-up.
+**Free files library:** [مكتبة ملفات مكتبك الذكي](https://matya1406-coder.github.io/free-tools/smart-office/?utm_source=customer-discovery-field-kit-8&utm_medium=readme) · [Join the Telegram channel](https://t.me/maktabak_alzaki) for every new free file.
 
-**محتاج نسخة مخصصة أو كاملة لشغلك؟** [ابعتلنا على تليجرام](https://t.me/mostafa_ideas_2050_bot?start=r_page_8) من غير تسجيل.
+**ملفات مجانية جاهزة:** [مكتبة مكتبك الذكي](https://matya1406-coder.github.io/free-tools/smart-office/?utm_source=customer-discovery-field-kit-8&utm_medium=readme) · [قناة التيليجرام](https://t.me/maktabak_alzaki) — كل ملف جديد بينزل هناك الأول.

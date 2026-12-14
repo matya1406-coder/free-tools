@@ -6,7 +6,7 @@ This is a ready-to-use first research deliverable, not completed research. Assum
 
 Working hypothesis: some founders have a recurring onboarding problem that email writing could address and have a practical way to pay for outside help. Alternative explanations include weak product fit, broken email delivery, unclear in-product guidance, low signup quality or no meaningful problem.
 
-This Markdown contains the full guide and an empty spreadsheet-ready structure. It is not a DOCX or XLSX. For a customer order, transfer the guide into DOCX and the tracker into XLSX; the pilot service delivers those editable formats. No research execution or onboarding email writing is included in this kit.
+This Markdown contains the full free guide and an empty spreadsheet-ready structure. Copy the tracker structure into your spreadsheet app if you want an editable XLSX. No research execution or onboarding email writing is included in this kit.
 
 ## Run the research
 
@@ -106,6 +106,6 @@ Suggested exploratory gate, chosen before interviews: consider a narrowly scoped
 
 ---
 
-**Need it customised, or a full version for your work?** [Message us on Telegram](https://t.me/mostafa_ideas_2050_bot?start=r_page_3), no sign-up.
+**Free files library:** [مكتبة ملفات مكتبك الذكي](https://matya1406-coder.github.io/free-tools/smart-office/?utm_source=research-kit-testing-a-saas-onboarding-e-3&utm_medium=readme) · [Join the Telegram channel](https://t.me/maktabak_alzaki) for every new free file.
 
-**محتاج نسخة مخصصة أو كاملة لشغلك؟** [ابعتلنا على تليجرام](https://t.me/mostafa_ideas_2050_bot?start=r_page_3) من غير تسجيل.
+**ملفات مجانية جاهزة:** [مكتبة مكتبك الذكي](https://matya1406-coder.github.io/free-tools/smart-office/?utm_source=research-kit-testing-a-saas-onboarding-e-3&utm_medium=readme) · [قناة التيليجرام](https://t.me/maktabak_alzaki) — كل ملف جديد بينزل هناك الأول.

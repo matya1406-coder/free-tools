@@ -2,11 +2,11 @@
 
 ## Assumptions and boundaries
 
-This is an actual analysis of the two supplied excerpts, not a report on interviews that have not been provided. The excerpts and their dates are taken as supplied; the linked pages have not been visited or verified. Each excerpt is treated as one independent source record, not as a verified unique buyer. No interview transcripts, participant counts, payment receipts, or product context are available. This Markdown document is the pilot's text sample; it is not a delivered PDF or DOCX.
+This is an actual analysis of the two supplied excerpts, not a report on interviews that have not been provided. The excerpts and their dates are taken as supplied; the linked pages have not been visited or verified. Each excerpt is treated as one independent source record, not as a verified unique buyer. No interview transcripts, participant counts, payment receipts, or product context are available. This Markdown document is a free text template and worked example.
 
 ## One-page executive summary
 
-**Decision:** Test a narrow service that summarizes existing written customer interview notes. These excerpts support exploring that service, but do not establish demand for this exact offer or its price.
+**Decision:** Share this as a free template for summarizing existing written customer interview notes. These excerpts do not establish demand for any paid service.
 
 **What the evidence says:** One commenter explicitly says they would pay for executive summaries and praises a prior summary [S1:L1]. Separately, a GitHub excerpt names a desired interview summary covering pains, willingness to pay, and scope changes [S2:L1]. These signals overlap around summarization, but describe different contexts.
 
@@ -14,9 +14,9 @@ This is an actual analysis of the two supplied excerpts, not a report on intervi
 
 **Willingness to pay:** There is one explicit, unpriced statement of willingness to pay for executive summaries in general [S1:L1]. There is no evidence of a purchase, budget, acceptable price, or willingness to pay for this particular interview-report service. The phrase “willingness to pay” in S2 is a requested research topic, not the author's own offer to pay.
 
-**Scope implication:** A useful pilot should produce a short summary, a source-linked pain table, a payment-statement table, and unresolved scope questions. Include a separate scope-implications column because S2 explicitly requests scope changes. Require existing written notes; do not infer authorization or readiness to conduct interviews from the issue text.
+**Scope implication:** A useful brief should produce a short summary, a source-linked pain table, a payment-statement table, and unresolved scope questions. Include a separate scope-implications column because S2 explicitly requests scope changes. Require existing written notes; do not infer authorization or readiness to conduct interviews from the issue text.
 
-**Recommended next decision:** Offer a free, bounded pilot and check whether either person has relevant anonymized notes and wants this output. Do not treat these two records as two committed customers. Do not set a validated paid price from these excerpts.
+**Recommended next decision:** Keep the template free and learn from how people use it. Do not treat these two records as two committed customers.
 
 ## Source register
 
@@ -53,9 +53,9 @@ The “10-15 interviews done” phrase is source text, not a verified dataset or
 |---|---|---|
 | Include pains, payment statements, and scope implications as distinct report sections. | S2:L1 | Supported as requested categories; preferred detail remains unknown. |
 | Use a concise executive summary as the entry point. | S1:L1 | Format preference in another context; confirm fit for interview notes. |
-| Accept existing written notes only. | Operational pilot boundary | Do usable notes exist, and does the sender have permission to share them? |
-| Limit an order to 6,000 words and one delivery. | Operational pilot boundary | Does the customer's complete dataset fit? If not, agree a bounded subset and disclose selection bias. |
-| Test a future price after licensing. | Owner hypothesis | Would the customer buy this exact output at an explicitly quoted price? |
+| Accept existing written notes only. | Template boundary | Do usable notes exist, and does the sender have permission to share them? |
+| Work in batches of about 6,000 words. | Template boundary | Does the dataset fit one batch? If not, split it and disclose selection bias. |
+| Keep it free; learn from real use. | Owner decision | Which parts do people actually use and request more of? |
 
 Other unresolved questions: What product and decision do the interviews concern? Are the participants buyers, users, or both? Are contrary responses missing? Does silence on price mean it was never asked? What does the author mean by “scope changes”? None can be answered from these excerpts.
 
@@ -95,6 +95,6 @@ Counting and review rules:
 
 ---
 
-**Need it customised, or a full version for your work?** [Message us on Telegram](https://t.me/mostafa_ideas_2050_bot?start=r_page_5), no sign-up.
+**Free files library:** [مكتبة ملفات مكتبك الذكي](https://matya1406-coder.github.io/free-tools/smart-office/?utm_source=executive-evidence-brief-customer-interv-5&utm_medium=readme) · [Join the Telegram channel](https://t.me/maktabak_alzaki) for every new free file.
 
-**محتاج نسخة مخصصة أو كاملة لشغلك؟** [ابعتلنا على تليجرام](https://t.me/mostafa_ideas_2050_bot?start=r_page_5) من غير تسجيل.
+**ملفات مجانية جاهزة:** [مكتبة مكتبك الذكي](https://matya1406-coder.github.io/free-tools/smart-office/?utm_source=executive-evidence-brief-customer-interv-5&utm_medium=readme) · [قناة التيليجرام](https://t.me/maktabak_alzaki) — كل ملف جديد بينزل هناك الأول.
